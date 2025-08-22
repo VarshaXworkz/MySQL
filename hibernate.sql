@@ -1,0 +1,1 @@
+SELECT * FROM hibernate_manytomany.studentdetails;

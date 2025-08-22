@@ -1,0 +1,2 @@
+create database hibernate_ManyToOne_CRUD;
+use hibernate_ManyToOne_CRUD;

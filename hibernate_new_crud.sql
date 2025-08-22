@@ -1,0 +1,1 @@
+SELECT * FROM hibernate_new_crud.it_employee;

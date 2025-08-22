@@ -1,0 +1,1 @@
+SELECT * FROM spring_projects.distributor_table;

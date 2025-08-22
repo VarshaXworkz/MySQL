@@ -1,0 +1,1 @@
+SELECT * FROM hibernate_onetoone_crud.student_name;

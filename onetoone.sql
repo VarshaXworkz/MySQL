@@ -1,0 +1,2 @@
+create database hibernate_OneToOne_CRUD;
+use hibernate_OneToOne_CRUD;

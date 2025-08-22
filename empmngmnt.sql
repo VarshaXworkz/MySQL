@@ -1,0 +1,1 @@
+SELECT * FROM empmgmt.employee_details;
